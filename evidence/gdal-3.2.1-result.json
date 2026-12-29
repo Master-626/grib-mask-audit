@@ -1,0 +1,158 @@
+{
+  "status": "difference",
+  "sha256": {
+    "source": "f2f9d25f4b81e17b4edafdb5c491d93666f43516ff86d4516ae10c06ce626fab",
+    "crop": "006399b7c020e9ac2be6b74a953929ffb2a76fae4c34a02ca1a5f0cc496b781e"
+  },
+  "source_size_xy": [
+    60,
+    60
+  ],
+  "source_offset_xy": [
+    0,
+    40
+  ],
+  "crop_size_xy": [
+    20,
+    20
+  ],
+  "cells": 400,
+  "expected_missing": 341,
+  "actual_missing": 0,
+  "expected_mask_sha256": "f154ef96360cd35bcac81e21b3531c8b354a2e840768efab03c2089ff42ef285",
+  "actual_mask_sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5",
+  "missing_to_data": 341,
+  "data_to_missing": 0,
+  "examples": [
+    {
+      "crop_xy": [
+        0,
+        0
+      ],
+      "source_xy": [
+        0,
+        40
+      ],
+      "longitude_udeg": 35000000,
+      "latitude_udeg": 40000000,
+      "change": "missing_to_data"
+    },
+    {
+      "crop_xy": [
+        1,
+        0
+      ],
+      "source_xy": [
+        1,
+        40
+      ],
+      "longitude_udeg": 35250000,
+      "latitude_udeg": 40000000,
+      "change": "missing_to_data"
+    },
+    {
+      "crop_xy": [
+        2,
+        0
+      ],
+      "source_xy": [
+        2,
+        40
+      ],
+      "longitude_udeg": 35500000,
+      "latitude_udeg": 40000000,
+      "change": "missing_to_data"
+    },
+    {
+      "crop_xy": [
+        3,
+        0
+      ],
+      "source_xy": [
+        3,
+        40
+      ],
+      "longitude_udeg": 35750000,
+      "latitude_udeg": 40000000,
+      "change": "missing_to_data"
+    },
+    {
+      "crop_xy": [
+        4,
+        0
+      ],
+      "source_xy": [
+        4,
+        40
+      ],
+      "longitude_udeg": 36000000,
+      "latitude_udeg": 40000000,
+      "change": "missing_to_data"
+    },
+    {
+      "crop_xy": [
+        5,
+        0
+      ],
+      "source_xy": [
+        5,
+        40
+      ],
+      "longitude_udeg": 36250000,
+      "latitude_udeg": 40000000,
+      "change": "missing_to_data"
+    },
+    {
+      "crop_xy": [
+        7,
+        0
+      ],
+      "source_xy": [
+        7,
+        40
+      ],
+      "longitude_udeg": 36750000,
+      "latitude_udeg": 40000000,
+      "change": "missing_to_data"
+    },
+    {
+      "crop_xy": [
+        8,
+        0
+      ],
+      "source_xy": [
+        8,
+        40
+      ],
+      "longitude_udeg": 37000000,
+      "latitude_udeg": 40000000,
+      "change": "missing_to_data"
+    },
+    {
+      "crop_xy": [
+        9,
+        0
+      ],
+      "source_xy": [
+        9,
+        40
+      ],
+      "longitude_udeg": 37250000,
+      "latitude_udeg": 40000000,
+      "change": "missing_to_data"
+    },
+    {
+      "crop_xy": [
+        10,
+        0
+      ],
+      "source_xy": [
+        10,
+        40
+      ],
+      "longitude_udeg": 37500000,
+      "latitude_udeg": 40000000,
+      "change": "missing_to_data"
+    }
+  ]
+}

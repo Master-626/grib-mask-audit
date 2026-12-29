@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+fresh/
+downloads/
+*.grb2
+input.zip

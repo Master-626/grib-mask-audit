@@ -1,0 +1,7 @@
+006399b7c020e9ac2be6b74a953929ffb2a76fae4c34a02ca1a5f0cc496b781e  evidence/gdal-3.2.1.grb2
+d4253d56b23a993867d01fedf75a1f15e98215466abae6b815400ae8c178c617  evidence/gdal-3.9.3.grb2
+f2f9d25f4b81e17b4edafdb5c491d93666f43516ff86d4516ae10c06ce626fab  evidence/input.grb2
+c01fe08f0f47bd2e881d99f28ef726f44de002cfc424ede4be3c1b966191ceda  examples/fixtures/larger.grb2
+0094793fff86d2206a69d05ef0e9f3074ba297ce68999e6094e03d051d6adcd3  evidence/gdal-3.2.1-result.json
+8aa3c1904e7307ddfc8d52e7dc15925e5a4834332c482727eaaf7872681c967e  evidence/gdal-3.9.3-result.json
+0793ca1b3066768813e6d128ba016ee58d1db16f8953f4987ce66c4d1b418253  evidence/larger-result.json

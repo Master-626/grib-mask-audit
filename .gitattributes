@@ -1,0 +1,4 @@
+* text=auto eol=lf
+evidence/** -text
+examples/fixtures/** -text
+*.grb2 -text

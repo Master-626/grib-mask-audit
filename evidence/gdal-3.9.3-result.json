@@ -1,0 +1,27 @@
+{
+  "status": "match",
+  "sha256": {
+    "source": "f2f9d25f4b81e17b4edafdb5c491d93666f43516ff86d4516ae10c06ce626fab",
+    "crop": "d4253d56b23a993867d01fedf75a1f15e98215466abae6b815400ae8c178c617"
+  },
+  "source_size_xy": [
+    60,
+    60
+  ],
+  "source_offset_xy": [
+    0,
+    40
+  ],
+  "crop_size_xy": [
+    20,
+    20
+  ],
+  "cells": 400,
+  "expected_missing": 341,
+  "actual_missing": 341,
+  "expected_mask_sha256": "f154ef96360cd35bcac81e21b3531c8b354a2e840768efab03c2089ff42ef285",
+  "actual_mask_sha256": "f154ef96360cd35bcac81e21b3531c8b354a2e840768efab03c2089ff42ef285",
+  "missing_to_data": 0,
+  "data_to_missing": 0,
+  "examples": []
+}
